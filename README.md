@@ -30,7 +30,7 @@ Le projet suit un pipeline structuré en 5 phases, documenté dans 14 notebooks 
 
 ### Point méthodologique clé
 
-**Split chronologique, jamais aléatoire.** Les données sont des ventes datées sur 2016-2018 : un split aléatoire laisserait le modèle s'entraîner sur des ventes futures pour prédire des ventes passées (fuite d'information). Le split respecte l'ordre chronologique (`sale_year`) : train = ventes les plus anciennes, test = ventes les plus récentes.
+**Split chronologique n'est pas aléatoire.** Les données sont des ventes datées sur 2016-2018 : un split aléatoire laisserait le modèle s'entraîner sur des ventes futures pour prédire des ventes passées (fuite d'information). Le split respecte l'ordre chronologique (`sale_year`) : train = ventes les plus anciennes, test = ventes les plus récentes.
 
 ## Structure du projet
 
@@ -92,4 +92,4 @@ Python · pandas · scikit-learn · XGBoost · PyTorch · matplotlib/seaborn · 
 
 ## Auteur
 
-Sherif — [Ecostatech](https://youtube.com/@ecostatech.2.0)
+Sherif BIAOU — www.linkedin.com/in/shérif-biaou
