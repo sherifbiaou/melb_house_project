@@ -1,0 +1,31 @@
+# Environnements Python
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Variables d'environnement
+.env
+
+# Données volumineuses (dé-commenter selon la politique du repo)
+# data/raw/*.csv
+# data/interim/*.csv
+
+# Modèles volumineux (dé-commenter si le repo doit rester léger)
+# models/ml/*.pkl
+# models/dl/*.pt
+
+# Système
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml

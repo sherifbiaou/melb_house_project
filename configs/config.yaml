@@ -1,0 +1,35 @@
+projet:
+  nom: "Prévision des prix immobiliers - Melbourne Housing"
+  version: "1.0.0"
+  graine_aleatoire: 42
+
+donnees:
+  fichier_brut: "data/raw/melb_data.csv"
+  fichier_interim: "data/interim/melb_interim.csv"
+  fichier_clean: "data/processed/melb_clean.csv"
+  cible: "Price"
+
+split:
+  colonne_chronologique: "sale_year"
+  taille_validation: 0.15
+  taille_test: 0.15
+
+ml:
+  modeles: ["regression_lineaire", "arbre_decision", "random_forest", "xgboost"]
+  n_iter_optimisation: 20
+  cv_folds: 5
+
+dl:
+  couches_cachees: [128, 64, 32]
+  taux_dropout: 0.2
+  taux_apprentissage: 0.001
+  taille_batch: 64
+  n_epochs_max: 150
+  patience_early_stopping: 12
+
+chemins:
+  modeles_ml: "models/ml"
+  modeles_dl: "models/dl"
+  preprocessing: "preprocessing"
+  figures: "reports/figures"
+  tables: "reports/tables"
